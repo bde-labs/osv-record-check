@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.9.3",
+  "id": "OSV-2024-0001",
+  "modified": "2020-01-02T03:04:05Z",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "PyPI",
+        "name": "example-widget"
+      },
+      "ranges": [
+        {
+          "type": "SEMVER",
+          "events": [
+            {"introduced": "0"},
+            {"fixed": "1.2.3"},
+            {"last_affected": "1.2.2"}
+          ]
+        }
+      ]
+    }
+  ]
+}
