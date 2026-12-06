@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "osv-record-check"
+version = "0.1.0"
+requires-python = ">=3.9"
+license = "MIT"
+description = "Check one saved OSV JSON record for schema 1.9.3 field rules."
+keywords = ["osv", "vulnerability", "json", "schema", "advisory", "cli"]
+dependencies = []
+
+[project.scripts]
+osv-record-check = "osv_record_check.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/osv-record-check"
+Issues = "https://github.com/bde-labs/osv-record-check/issues"
+
+[tool.setuptools]
+packages = ["osv_record_check"]

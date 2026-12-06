@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.9.3",
+  "id": "OSV-2024-0001",
+  "modified": "2020-01-02T03:04:05Z",
+  "published": "2020-01-01T00:00:00Z",
+  "aliases": null,
+  "summary": "Made-up record for a made-up widget.",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "PyPI",
+        "name": "example-widget"
+      },
+      "ranges": [
+        {
+          "type": "SEMVER",
+          "events": [
+            {"introduced": "0"},
+            {"fixed": "1.2.3"}
+          ]
+        },
+        {
+          "type": "GIT",
+          "repo": "https://example.invalid/demo/widget",
+          "events": [
+            {"introduced": "0"},
+            {"fixed": "0123456789abcdef0123456789abcdef01234567"}
+          ]
+        }
+      ]
+    }
+  ],
+  "credits": [
+    {"name": "example-finder", "type": "FINDER"}
+  ]
+}
