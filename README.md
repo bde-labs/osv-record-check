@@ -25,3 +25,5 @@ This is an offline field checker. It does not determine whether a version is aff
 ## Contributing
 
 Issues, fixtures, and pull requests are welcome. Please report issues at https://github.com/bde-labs/osv-record-check/issues. Run `bash check` from the checkout.
+
+Questions and ideas are welcome in [Discussions](https://github.com/bde-labs/osv-record-check/discussions). Report bugs in [Issues](https://github.com/bde-labs/osv-record-check/issues).
